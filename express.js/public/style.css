@@ -1,0 +1,19 @@
+.h1{
+    color: red;
+    font-size: 25px;
+    background-color: rgb(255, 212, 102);
+    padding: 10px;
+}
+.p{
+    font-weight: bold;
+    font-size: 20px;
+}
+.nav{
+    display: flex;
+    gap: 20px;
+    list-style: none;
+}
+.link{
+ text-decoration: none;
+ color: black;
+}

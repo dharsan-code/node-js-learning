@@ -1,0 +1,21 @@
+<h2>User Details</h2>
+<table border="1" cellpadding="10">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Email</th>
+        <th>Phone</th>
+        <th colspan="2">Actions</th>
+    </tr>
+    
+    {{#each users}}
+    <tr>
+        <td>{{this.id}}</td>
+        <td>{{this.name}}</td>
+        <td>{{this.email}}</td>
+        <td>{{this.phone}}</td>
+        <td><a href="/delete-user/{{this.id}}"><button type="button">DELETE</button></a></td>
+        <td><a href="/edit-user/{{this.id}}"><button type="button">EDIT</button></a></td>
+    </tr>
+    {{/each}}
+</table>
